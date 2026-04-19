@@ -1,0 +1,112 @@
+.container-sign {
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #ffffff;
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 30px 25px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.container-sign h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.form-label.sl-heading {
+    font-size: 14px;
+    font-weight: 500;
+    color: #bbbbbb;
+}
+
+.form-control {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+.form-control::placeholder {
+    color: #888;
+}
+
+.download-btn {
+    width: 100%;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 50px;
+    margin: 20px 0px;
+    transition: 0.3s;
+    border: none;
+}
+
+.download-btn:hover {
+    background-color: #dddddd;
+    color: #003366;
+    transform: translateY(-2px);
+}
+
+p {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+#outputText {
+    display: inline-block;
+    color: #00ffcc;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.cipher {
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(103, 129, 247);
+    padding: 9px 20px;
+    font-size: 16px;
+    border-radius: 50px;
+    transition: 0.3s background-color;
+    display: inline-block;
+    text-align: center;
+    min-width: 200px;
+}
+
+.cipher:hover {
+    color: #011d70;
+    background: #ffffff;
+}
+
+.login-button2 {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #6781f7;
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(103, 129, 247, 0.2);
+}
+
+.login-button2:hover {
+    background-color: #ffffff;
+    color: #011d70;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+@media screen and (max-width: 480px) {
+    .login-button2 {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
